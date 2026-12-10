@@ -31,7 +31,18 @@
 </div>
 <p style="font-size:14px;color:#555">الصور من البرنامج نفسه على ملف تجريبي، وليست بيانات عميل.<br>Screenshots of the program itself on a sample file, not client data.</p>
 <h4>مؤشرات حسب القطاع<br>KPIs by sector</h4><img src="shots/sales.png" alt="Sales sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0"><img src="shots/retail.png" alt="Retail sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0"><img src="shots/restaurant.png" alt="Restaurant sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0"><img src="shots/inventory.png" alt="Inventory sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0"><img src="shots/hr.png" alt="HR sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0"><img src="shots/finance.png" alt="Finance sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0"><img src="shots/clinic.png" alt="Clinic sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0"><img src="shots/production.png" alt="Production sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0"><img src="shots/contracting.png" alt="Contracting sector KPIs" loading="lazy" style="max-width:100%;border:1px solid #d9e2f3;border-radius:8px;margin:4px 0">
-<p style="font-size:14px;color:#555">السرعة: حوالي دقيقة لمليون صف × 6 أعمدة (ملف CSV، كل الصفوف مستخدمة) على جهاز بمعالج واحد و2 جيجا رام؛ 44.7 ثانية و79.1 ثانية في تجربتين؛ لم نقِسها على جهاز عادي.<br>Speed: about a minute for 1,000,000 rows x 6 columns, CSV input, all rows used, on a 1-core 2 GB machine; 44.7 s and 79.1 s in two runs; not measured on a typical PC.</p>
+<h3>اللي بتستلمه بعد الدفع<br>What you receive after payment</h3>
+<p>فولدر واحد بعد فك الضغط، جواه:</p>
+<ul>
+<li><b>UDA.exe</b> - البرنامج نفسه، بيشتغل من غير تثبيت</li>
+<li><b>شغل البرنامج.bat</b> - ملف صغير بتدوس عليه عشان يفتح البرنامج</li>
+<li><b>اقرأني قبل التشغيل.txt</b> - طريقة التشغيل وأول ملف تجربه</li>
+<li><b>QUICK_START_AR.md</b> و<b>V202_RELEASE_NOTES_AR.md</b> - دليل مختصر وملاحظات الإصدار</li>
+<li><b>EXE_SELFTEST.json</b> و<b>EXE_DEEP_SELFTEST.json</b> - نتيجة الفحص الذاتي للبرنامج</li>
+<li>ملفات التشغيل اللي البرنامج محتاجها عشان يشتغل من غير تثبيت</li>
+</ul>
+<p>وبعد التحليل البرنامج بيعمل فولدر مخرجات فيه ملف Excel وتقرير Word وتقرير PDF وملفات CSV والرسومات ومشروع Power BI بصيغة PBIP.</p>
+<p style="font-size:14px;color:#555">نطاق الاستخدام: البرنامج بيشتغل على ملفات كبيرة، بس مش على أي جهاز. تحليل ملف مليون صف بياخد دقائق، وبناء ملف الإكسل النهائي منه بيحتاج ذاكرة أكبر من 1 جيجا، فالأجهزة اللي عندها 1 جيجا رام مش كافية للمرحلة دي.</p>
 
 <h3>السعر</h3>
 <table style="width:100%;border-collapse:collapse" border="1" cellpadding="8"><tr><th>المنتج</th><th>السعر</th><th>تشمل</th></tr>
@@ -54,9 +65,21 @@
 <div dir="ltr" lang="en">
 <h2 style="color:#1F3864">UDA: Excel and CSV analysis in Arabic and English</h2>
 <p>A Windows program that reads Excel and CSV files in Arabic or English, cleans the data, scores its quality, and writes an executive summary with findings, recommendations and a ready Word report. Runs on your own computer, no subscription.</p>
+<h3>What you receive after payment</h3>
+<p>One folder after you unzip it, containing:</p>
+<ul>
+<li><b>UDA.exe</b> - the program itself; it runs without installing anything</li>
+<li><b>شغل البرنامج.bat</b> - a small file you double-click to open the program</li>
+<li><b>اقرأني قبل التشغيل.txt</b> - how to run it, and the first file to try</li>
+<li><b>QUICK_START_AR.md</b> and <b>V202_RELEASE_NOTES_AR.md</b> - a short guide and the release notes</li>
+<li><b>EXE_SELFTEST.json</b> and <b>EXE_DEEP_SELFTEST.json</b> - the program's own self-test results</li>
+<li>the runtime files the program needs so it runs without installing anything</li>
+</ul>
+<p>After an analysis the program writes an output folder with an Excel workbook, a Word report, a PDF report, CSV files, the charts, and a Power BI project (PBIP).</p>
 <h3>Price</h3>
 <table style="width:100%;border-collapse:collapse" border="1" cellpadding="8"><tr><th>Product</th><th>Price</th><th>Includes</th></tr>
 <tr><td>UDA program</td><td><b>$25</b></td><td>Lifetime licence for one computer; it runs on your machine</td></tr></table>
+<p style="font-size:14px;color:#555">Scope: the program handles large files, but not on any machine. Analysing a one-million-row file takes minutes, and building the final Excel workbook from it needs more than 1 GB of RAM, so a 1 GB machine is not enough for that stage.</p>
 <p style="font-size:14px;color:#555">One-time payment, no subscription. If it does not run on your computer, we fix it or refund the $25.</p>
 <p style="font-size:14px;color:#555">The program is unsigned, so Windows may warn: click More info, then Run anyway. With Microsoft Excel installed on Windows the program also builds native PivotTables, Slicers and a Timeline inside the workbook; without Excel everything else still works, and the table filters and dashboard controls stay. PDF reports are written by the program itself, with no Excel and no LibreOffice needed. LibreOffice is optional: if it is installed, the program uses it to recalculate Excel formulas.</p>
 <p style="font-size:14px;color:#555">Payment: InstaPay for buyers in Egypt, PayPal for buyers outside Egypt. We send the payment details on WhatsApp, and the program is delivered after payment is confirmed.</p>
